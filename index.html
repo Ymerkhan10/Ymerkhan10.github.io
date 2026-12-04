@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umer Khan (@Ymerkhan10) — 3D Web, App Dev, Creative Media, Excel &amp; Growth Marketing</title>
+  <meta name="description" content="Portfolio of Umer Khan — 3D Animation &amp; Dynamic Web Developer, Web &amp; Graphic Designer, App Developer, Video Editor, Excel &amp; Microsoft 365 Expert, SEO, Lead Generation, Meta Ads &amp; Social Media Marketing." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307050c'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' fill='%23c59bff' font-family='sans-serif' font-weight='700' font-size='30'%3EUK%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Umer Khan</span>
+        <span class="brand-handle">@Ymerkhan10</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work">Showcase</a>
+        <a href="#services">Specialties</a>
+        <a href="#contact" class="nav-cta">Start a Project</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero with interactive 3D canvas + realistic studio preview -->
+    <section class="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Available for Freelance &amp; Agency Projects
+          </div>
+          <h1>
+            <span class="gradient-text">3D Web, Media</span> &amp; Growth Systems.
+          </h1>
+          <p class="hero-lead">
+            <strong>Umer Khan</strong> — 3D &amp; dynamic websites, app dev, video editing, graphic design, Excel &amp; M365, plus SEO &amp; Meta Ads.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">View Visual Showcase</a>
+            <a href="#contact" class="btn btn-ghost">Hire Me</a>
+          </div>
+          <div class="role-pills" aria-label="Core specialties">
+            <span>3D &amp; Dynamic Web</span>
+            <span>App Dev</span>
+            <span>Video &amp; Design</span>
+            <span>Excel &amp; M365</span>
+            <span>SEO · Meta Ads · SMM</span>
+          </div>
+        </div>
+
+        <aside class="hero-stage" aria-label="Featured 3D web visual">
+          <div class="stage-card tilt-card">
+            <div class="stage-top">
+              <span class="win-dots"><i></i><i></i><i></i></span>
+              <span class="mono-tag">featured-studio.3d</span>
+            </div>
+            <div class="hero-photo-wrap">
+              <img src="assets/3d-web-showcase.jpg" alt="Interactive 3D website and WebGL experience displayed on laptop and desktop monitor" class="hero-photo" />
+              <div class="photo-caption-bar">
+                <span class="badge-live">3D WebGL</span>
+                <span>Interactive 3D &amp; Dynamic Web</span>
+              </div>
+            </div>
+            <div class="stage-metrics compact">
+              <div class="metric-box">
+                <span class="metric-label">Build</span>
+                <strong>3D Web &amp; Apps</strong>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label">Create</span>
+                <strong>Video &amp; Design</strong>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label">Automate</span>
+                <strong>Excel &amp; M365</strong>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label">Scale</span>
+                <strong>SEO &amp; Meta Ads</strong>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Visual-First Portfolio Showcase -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">01 / VISUAL PORTFOLIO</p>
+            <h2>Selected Work &amp; Live Previews</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter portfolio work">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="dev" type="button">3D Web &amp; Apps</button>
+            <button class="filter-btn" data-filter="media" type="button">Video &amp; Design</button>
+            <button class="filter-btn" data-filter="growth" type="button">SEO &amp; Meta Ads</button>
+            <button class="filter-btn" data-filter="m365" type="button">Excel &amp; M365</button>
+          </div>
+        </div>
+
+        <div class="showcase-grid">
+          <!-- 1. 3D Animation, Dynamic Web & App Development -->
+          <article class="work-card tilt-card" data-category="dev">
+            <div class="mockup-frame">
+              <div class="mockup-topbar">
+                <span class="win-dots"><i></i><i></i><i></i></span>
+                <span class="url-pill">3d-web-apps.studio</span>
+                <div class="mini-tabs">
+                  <button class="mini-tab active" data-card-mode="photo" data-target="card-dev" type="button">Visual</button>
+                  <button class="mini-tab" data-card-mode="demo" data-target="card-dev" type="button">Live 3D</button>
+                </div>
+              </div>
+              <div class="card-media-box" id="card-dev">
+                <div class="photo-view active">
+                  <img src="assets/3d-web-showcase.jpg" alt="3D animated website and app UI showcase on dark desk setup" class="showcase-photo zoomable-img" />
+                </div>
+                <div class="demo-view">
+                  <div class="web-preview-stage">
+                    <canvas class="mini-3d-canvas" aria-hidden="true"></canvas>
+                    <div class="web-preview-overlay">
+                      <span class="mini-chip">WebGL / Dynamic UI</span>
+                      <strong>Interactive 3D Experience</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-info compact-info">
+              <div class="work-tags">
+                <span>3D Animation Web</span>
+                <span>Dynamic Sites</span>
+                <span>App Dev</span>
+              </div>
+              <h3>3D Websites, Web Design &amp; App Development</h3>
+            </div>
+          </article>
+
+          <!-- 2. Video Editing & Graphic Design -->
+          <article class="work-card tilt-card" data-category="media">
+            <div class="mockup-frame">
+              <div class="mockup-topbar">
+                <span class="win-dots"><i></i><i></i><i></i></span>
+                <span class="url-pill">creative-suite.studio</span>
+                <div class="mini-tabs">
+                  <button class="mini-tab active" data-card-mode="photo" data-target="card-media" type="button">Visual</button>
+                  <button class="mini-tab" data-card-mode="demo" data-target="card-media" type="button">Timeline</button>
+                </div>
+              </div>
+              <div class="card-media-box" id="card-media">
+                <div class="photo-view active">
+                  <img src="assets/video-design-showcase.jpg" alt="Video editing timeline on ultrawide monitor and graphic design tablet setup" class="showcase-photo zoomable-img" />
+                </div>
+                <div class="demo-view">
+                  <div class="nle-viewport">
+                    <div class="nle-monitor">
+                      <div class="nle-screen">
+                        <span class="timecode" id="nle-timecode">00:12:18</span>
+                        <div class="nle-frame-art">
+                          <span>COLOR GRADED · 60FPS</span>
+                          <strong>Commercial &amp; Reel Cut</strong>
+                        </div>
+                        <button class="play-toggle" id="timeline-toggle" type="button">Pause</button>
+                      </div>
+                    </div>
+                    <div class="nle-timeline">
+                      <div class="playhead" id="nle-playhead"></div>
+                      <div class="track">
+                        <span class="track-label">V2</span>
+                        <div class="clip clip-fx" style="left: 16%; width: 24%;">Motion GFX</div>
+                        <div class="clip clip-fx" style="left: 56%; width: 26%;">3D Title</div>
+                      </div>
+                      <div class="track">
+                        <span class="track-label">V1</span>
+                        <div class="clip clip-v" style="left: 8%; width: 30%;">A-Roll</div>
+                        <div class="clip clip-v" style="left: 40%; width: 28%;">B-Roll</div>
+                        <div class="clip clip-v" style="left: 70%; width: 26%;">CTA</div>
+                      </div>
+                      <div class="track">
+                        <span class="track-label">A1</span>
+                        <div class="clip clip-a" style="left: 8%; width: 88%;">SFX + Beat Sync Audio</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-info compact-info">
+              <div class="work-tags">
+                <span>Video Editing</span>
+                <span>Graphic Design</span>
+                <span>Brand Visuals</span>
+              </div>
+              <h3>Video Editing, Brand Identity &amp; Ad Creatives</h3>
+            </div>
+          </article>
+
+          <!-- 3. SEO, Local SEO, Paid SEO, Lead Gen & Meta Ads -->
+          <article class="work-card tilt-card" data-category="growth">
+            <div class="mockup-frame">
+              <div class="mockup-topbar">
+                <span class="win-dots"><i></i><i></i><i></i></span>
+                <span class="url-pill">growth-ads.analytics</span>
+                <div class="mini-tabs">
+                  <button class="mini-tab active" data-card-mode="photo" data-target="card-growth" type="button">Visual</button>
+                  <button class="mini-tab" data-card-mode="demo" data-target="card-growth" type="button">Metrics</button>
+                </div>
+              </div>
+              <div class="card-media-box" id="card-growth">
+                <div class="photo-view active">
+                  <img src="assets/seo-ads-showcase.jpg" alt="SEO, Local Map Pack, and Meta Ads analytics dashboard on dark studio monitor" class="showcase-photo zoomable-img" />
+                </div>
+                <div class="demo-view">
+                  <div class="growth-stage">
+                    <div class="growth-switch-row">
+                      <button class="mini-tab active" data-growth="seo" type="button">SEO &amp; Local</button>
+                      <button class="mini-tab" data-growth="meta" type="button">Meta Ads</button>
+                      <button class="mini-tab" data-growth="leads" type="button">Lead Gen</button>
+                    </div>
+                    <div class="growth-kpis">
+                      <div class="gkpi">
+                        <span id="gkpi-1-label">Local Pack Rank</span>
+                        <strong id="gkpi-1-val">Top 3 Map</strong>
+                      </div>
+                      <div class="gkpi">
+                        <span id="gkpi-2-label">Organic + Paid SEO</span>
+                        <strong id="gkpi-2-val">+210% Traffic</strong>
+                      </div>
+                      <div class="gkpi">
+                        <span id="gkpi-3-label">Conversion Focus</span>
+                        <strong id="gkpi-3-val">High-Intent</strong>
+                      </div>
+                    </div>
+                    <div class="growth-bars" id="growth-bars" aria-hidden="true">
+                      <div style="height: 36%"><span>M1</span></div>
+                      <div style="height: 52%"><span>M2</span></div>
+                      <div style="height: 64%"><span>M3</span></div>
+                      <div style="height: 78%"><span>M4</span></div>
+                      <div style="height: 92%" class="peak"><span>M5</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-info compact-info">
+              <div class="work-tags">
+                <span>SEO &amp; Local SEO</span>
+                <span>Paid SEO</span>
+                <span>Meta Ads &amp; SMM</span>
+              </div>
+              <h3>SEO, Lead Generation &amp; Meta Ads Campaigns</h3>
+            </div>
+          </article>
+
+          <!-- 4. Excel & Microsoft 365 -->
+          <article class="work-card tilt-card" data-category="m365">
+            <div class="mockup-frame">
+              <div class="mockup-topbar">
+                <span class="win-dots"><i></i><i></i><i></i></span>
+                <span class="url-pill">M365_Dashboard.xlsx</span>
+                <div class="mini-tabs">
+                  <button class="mini-tab active" data-card-mode="photo" data-target="card-m365" type="button">Visual</button>
+                  <button class="mini-tab" data-card-mode="demo" data-target="card-m365" type="button">Live Sheet</button>
+                </div>
+              </div>
+              <div class="card-media-box" id="card-m365">
+                <div class="photo-view active">
+                  <img src="assets/excel-m365-showcase.jpg" alt="Microsoft Excel and Microsoft 365 executive KPI dashboard on laptop and display" class="showcase-photo zoomable-img" />
+                </div>
+                <div class="demo-view">
+                  <div class="excel-stage">
+                    <div class="growth-switch-row">
+                      <button class="mini-tab active" data-sheet="kpi" type="button">KPI Sheet</button>
+                      <button class="mini-tab" data-sheet="ads" type="button">Ad Tracker</button>
+                    </div>
+                    <div class="formula-bar">
+                      <span class="fx-label">fx</span>
+                      <code id="excel-formula">=SUMIFS(Revenue[Total], Revenue[Channel], "Meta Ads", Revenue[Status], "Closed")</code>
+                    </div>
+                    <table class="excel-table" id="excel-table">
+                      <thead>
+                        <tr>
+                          <th>Channel</th>
+                          <th>Leads</th>
+                          <th>Conv %</th>
+                          <th>Status</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Local SEO</td>
+                          <td>148</td>
+                          <td>18.4%</td>
+                          <td><span class="cell-pill ok">Scaling</span></td>
+                        </tr>
+                        <tr>
+                          <td>Meta Ads</td>
+                          <td>265</td>
+                          <td>14.2%</td>
+                          <td><span class="cell-pill ok">Active</span></td>
+                        </tr>
+                        <tr>
+                          <td>Paid SEO</td>
+                          <td>112</td>
+                          <td>16.9%</td>
+                          <td><span class="cell-pill info">Optimized</span></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-info compact-info">
+              <div class="work-tags">
+                <span>Excel Expert</span>
+                <span>Microsoft 365</span>
+                <span>KPI Dashboards</span>
+              </div>
+              <h3>Excel Dashboards &amp; Microsoft 365 Systems</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Gallery Strip -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <p class="section-kicker">02 / FOUR CORE PILLARS</p>
+        <h2>Build · Brand · Automate · Scale</h2>
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>3D &amp; Dynamic Web + Apps</h3>
+            <p>Interactive 3D sites, responsive web design, and custom apps.</p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Video &amp; Graphic Design</h3>
+            <p>High-retention video edits, branding, posters, and thumbnails.</p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>SEO, Meta Ads &amp; SMM</h3>
+            <p>Local &amp; paid SEO, lead generation, and Meta Ads scaling.</p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">04</span>
+            <h3>Excel &amp; Microsoft 365</h3>
+            <p>KPI dashboards, formulas, and automated M365 workflows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-kicker">03 / CONNECT</p>
+          <h2>Let's Build Your Next Project</h2>
+          <p class="section-sub">
+            Available for 3D dynamic websites, apps, video &amp; graphic design, Excel/M365 dashboards, and SEO/Meta Ads campaigns.
+          </p>
+          <div class="social-links">
+            <a href="https://github.com/Ymerkhan10" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub · @Ymerkhan10</a>
+            <a href="https://www.instagram.com/ymerkhan/" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram · @ymerkhan</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <label>
+            <span>Your Name</span>
+            <input type="text" name="name" placeholder="Client or company name" required />
+          </label>
+          <label>
+            <span>Email or Contact Handle</span>
+            <input type="text" name="contact" placeholder="you@example.com" required />
+          </label>
+          <label>
+            <span>Project Focus</span>
+            <select name="service">
+              <option>3D Animation / Dynamic Website</option>
+              <option>Web Design / App Development</option>
+              <option>Video Editing &amp; Graphic Design</option>
+              <option>SEO, Local/Paid SEO &amp; Lead Generation</option>
+              <option>Meta Ads &amp; Social Media Marketing</option>
+              <option>Excel &amp; Microsoft 365 Automation</option>
+            </select>
+          </label>
+          <label>
+            <span>Project Brief</span>
+            <textarea name="message" rows="3" placeholder="Share goals, timeline, or links..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary full-width">Send Project Inquiry</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close preview">×</button>
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Umer Khan (@Ymerkhan10)</span>
+      <span>3D Web · Apps · Design · Video · Excel &amp; M365 · SEO &amp; Meta Ads</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

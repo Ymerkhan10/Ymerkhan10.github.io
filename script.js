@@ -109,6 +109,21 @@ const doorCatalog = {
     ],
     projects: [
       {
+        eyebrow: "FLAGSHIP PRODUCT WEBSITE · INTERACTIVE DEMO",
+        name: "PinPop — Virtual GPS Web Experience",
+        sub: "pinpop.lol · Interactive World Map, Live Teleport Demo & Product Site",
+        desc: "Product website for PinPop ('Ghost your GPS. Be anywhere.') featuring an interactive dotted world map with WGS 84 live coordinates, 10 one-tap city teleports, iPhone & macOS previews, and seamless download/pricing flows.",
+        deliverables: [
+          "Dark obsidian & lime-accented product landing page with interactive iPhone mockup",
+          "Live dotted world map demo with instant WGS 84 coordinate & city teleport switcher",
+          "Clear 3-step setup guide, FAQ accordions, pricing cards & boarding-pass CTA",
+        ],
+        tags: ["Product Website", "Interactive Map", "PinPop", "UI/UX"],
+        img: "assets/proj-pinpop-web.jpg",
+        alt: "PinPop interactive dotted world map web showcase",
+        url: "pinpop.lol",
+      },
+      {
         eyebrow: "FINTECH & PAYMENTS · UNITED ARAB EMIRATES",
         name: "PayNest Technologies",
         sub: "paynest.ae · Website Build, SEO & Paid Growth",
@@ -263,15 +278,46 @@ const doorCatalog = {
   app: {
     kicker: "02 / APP, SOFTWARE & AI DEVELOPMENT",
     title: "App, Software & AI Development",
-    desc: "Cross-platform Flutter mobile apps, Python & API automation, AI desktop assistants, 24/7 bilingual AI voice agents, and custom business software.",
+    desc: "Cross-platform Flutter apps running on Android, iOS (iPhone), macOS, Windows PC & Web—alongside AI desktop assistants, 24/7 bilingual voice agents, and custom software.",
     bullets: [
+      { icon: "✦", text: "PinPop (pinpop.lol) — Cross-platform Flutter app for Android, iOS, Mac, PC & Web" },
       { icon: "◎", text: "SparkMind — Context-aware AI desktop assistant & multi-app automation" },
       { icon: "☎", text: "24/7 Bilingual English/Arabic AI Call Center & Booking Agents with CRM" },
-      { icon: "▣", text: "Cross-platform Flutter iOS & Android apps, Mobile UI/UX & store launches" },
+      { icon: "▣", text: "Unified Flutter codebase, native UI/UX, USB/Wi-Fi sync & device licensing" },
       { icon: "⚙", text: "Custom software, Python tools, API integrations & workflow automation" },
-      { icon: "✓", text: "ElevateX — Structured CXO rebranding & SWOT intelligence platform" },
     ],
     projects: [
+      {
+        eyebrow: "FLAGSHIP FLUTTER APP · ANDROID · iOS · MAC · WINDOWS · WEB",
+        name: "PinPop — Cross-Platform Flutter GPS App",
+        sub: "pinpop.lol · Built with Flutter for Mobile, Desktop & Web",
+        desc: "A cross-platform virtual GPS application built in Flutter that runs seamlessly across Android, iOS (iPhone), macOS (Mac), Windows PC, and Web—allowing users to teleport system-wide GPS without root or jailbreak, simulate walk/bike/drive routes, and restore real GPS in one click.",
+        deliverables: [
+          "Engineered in Flutter for true cross-platform reach: Android, iOS, macOS, Windows PC & Web",
+          "No-root / no-jailbreak system-wide GPS teleportation with 1-click real location restore",
+          "Multi-stop route simulation (walk, bike, drive speeds) & Wi-Fi remote control",
+          "Privacy-first architecture: saved places & routes stored locally with zero server tracking",
+        ],
+        tags: ["Flutter", "Android & iOS", "macOS & Windows", "Cross-Platform"],
+        img: "assets/proj-pinpop-app.jpg",
+        alt: "PinPop cross-platform Flutter app on iPhone and mobile",
+        url: "pinpop.lol · Flutter Mobile",
+      },
+      {
+        eyebrow: "FLUTTER DESKTOP SUITE · MACOS & WINDOWS PC",
+        name: "PinPop Desktop — Search. Set. Done.",
+        sub: "macOS & Windows PC Host App · Saved Places, Routes & USB/Wi-Fi Control",
+        desc: "Companion desktop experience for Mac and Windows PC built with Flutter—manage saved locations, multi-stop routes, connected iPhone/Android devices, and instant location restore from one clean dark UI.",
+        deliverables: [
+          "Cross-platform macOS & Windows desktop interface with interactive map canvas",
+          "Saved Places library, custom multi-stop routes & connected device manager",
+          "Device-bound licensing & 2-minute plug-and-play USB + Wi-Fi setup",
+        ],
+        tags: ["Flutter Desktop", "macOS & PC", "USB & Wi-Fi Sync", "UI Design"],
+        img: "assets/proj-pinpop-desktop.jpg",
+        alt: "PinPop Flutter desktop app for Mac and Windows showing saved places and connected iPhone",
+        url: "pinpop.lol · Flutter Desktop",
+      },
       {
         eyebrow: "AI DESKTOP APPLICATION",
         name: "SparkMind — Intelligent AI Assistant",

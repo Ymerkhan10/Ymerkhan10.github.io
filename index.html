@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Umer Khan — 3D Web, App Dev, Video &amp; Design, Excel &amp; Growth Marketing</title>
-  <meta name="description" content="Portfolio of Umer Khan (@Ymerkhan10) — 3D Animation &amp; Dynamic Web Developer, App Developer, Video Editor, Graphic &amp; Web Designer, Excel &amp; Microsoft 365 Expert, SEO, Lead Generation, Meta Ads &amp; Social Media Marketing." />
-  <link rel="icon" type="image/png" href="assets/favicon.png" />
-  <link rel="apple-touch-icon" href="assets/favicon.png" />
+  <meta name="description" content="Portfolio of Umer Khan (@Ymerkhan10) — Web &amp; 3D Developer, AI &amp; App Builder, Founder of Scents Enclave, Video Editor, Graphic Designer, Excel &amp; Microsoft 365 Expert, SEO &amp; Meta Ads Specialist." />
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=2" />
+  <link rel="apple-touch-icon" href="assets/favicon.png?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -20,12 +20,17 @@
     <span class="cord-knob">
       <span class="cord-bulb"></span>
     </span>
-    <span class="cord-hint" id="cord-hint">Pull</span>
+    <span class="cord-hint" id="cord-hint">Dark</span>
   </button>
 
-  <!-- Minimal Top Navigation -->
+  <!-- Responsive Top Navigation -->
   <header class="site-header">
     <div class="container nav-inner">
+      <a href="#home" class="mobile-brand" data-nav="home">
+        <span class="avail-dot"></span>
+        <span>Umer Khan</span>
+      </a>
+
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#home" class="nav-link active" data-nav="home">Home</a>
         <a href="#doors" class="nav-link" data-open-door="web">Web &amp; 3D Dev</a>
@@ -35,8 +40,28 @@
         <a href="#story" class="nav-link" data-nav="story">My Story</a>
         <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
       </nav>
+
       <div class="nav-right">
         <span class="avail-pill"><i class="avail-dot"></i> Available for work</span>
+        <button type="button" class="mobile-theme-btn" id="mobile-theme-btn" aria-label="Switch Light and Dark theme">
+          <span id="mobile-theme-label">Dark</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="container mobile-drawer-inner">
+        <a href="#home" class="drawer-link" data-nav="home">Home</a>
+        <a href="#doors" class="drawer-link" data-open-door="web">01 · Web &amp; 3D Development</a>
+        <a href="#doors" class="drawer-link" data-open-door="app">02 · App &amp; AI Development</a>
+        <a href="#doors" class="drawer-link" data-open-door="design">03 · Design, Video &amp; Brands</a>
+        <a href="#doors" class="drawer-link" data-open-door="growth">04 · Growth, SEO &amp; Excel M365</a>
+        <a href="#story" class="drawer-link" data-nav="story">My Story</a>
+        <a href="#contact" class="drawer-link" data-nav="contact">Contact</a>
       </div>
     </div>
   </header>
@@ -50,7 +75,7 @@
         <div class="hero-left">
           <div class="eyebrow-tag">
             <span class="dot-sm"></span>
-            <span>Independent Freelancer</span>
+            <span>Independent Freelancer · Scents Enclave Founder</span>
           </div>
           <h1 class="hero-title">
             Hi, I'm Umer.
@@ -84,7 +109,7 @@
 
         <div class="hero-right">
           <div class="portrait-stage">
-            <img src="assets/umer-portrait.jpg" alt="Portrait of Umer Khan" class="hero-portrait" />
+            <img src="assets/umer-portrait.jpg?v=2" alt="Portrait of Umer Khan" class="hero-portrait" />
             <a href="#story" class="portrait-badge">
               <span class="dot-sm"></span>
               <span>My Story</span>
@@ -95,7 +120,7 @@
 
       <div class="container hero-footer-bar">
         <span>• AVAILABLE FOR WORK</span>
-        <span>3D WEB · APPS · VIDEO · DESIGN · EXCEL · SEO &amp; META ADS</span>
+        <span>PK · UAE · KSA · USA · GLOBAL PROJECTS</span>
       </div>
     </section>
 
@@ -106,10 +131,10 @@
         <div class="doors-header">
           <div class="eyebrow-tag centered">
             <span class="dot-sm"></span>
-            <span>Behind every door is a craft</span>
+            <span>Real client projects &amp; shipped products</span>
           </div>
           <h2>Magic happens behind the doors</h2>
-          <p class="section-caption">Select a door to inspect what's inside, then step through to explore full visual showcases.</p>
+          <p class="section-caption">Tap any door to preview what's inside, then step through to explore live case studies and workbooks.</p>
         </div>
 
         <div class="doors-stage" id="doors-stage" data-mode="grid">
@@ -130,7 +155,7 @@
                   <span class="brass-handle" aria-hidden="true"></span>
                 </button>
               </div>
-              <span class="door-hover-pill">Open the door →</span>
+              <span class="door-hover-pill">Open door →</span>
             </div>
 
             <!-- Door 2: App Development -->
@@ -139,17 +164,17 @@
                 <div class="door-void">
                   <span>Enter Studio →</span>
                 </div>
-                <button class="door-leaf door-slate" type="button" aria-label="App Development door">
+                <button class="door-leaf door-slate" type="button" aria-label="App and AI Development door">
                   <span class="door-arch-panel top-panel"></span>
                   <span class="brass-plate">
                     <small>02</small>
-                    <strong>APP DEV</strong>
+                    <strong>APP &amp; AI DEV</strong>
                   </span>
                   <span class="door-arch-panel bottom-panel"></span>
                   <span class="brass-handle" aria-hidden="true"></span>
                 </button>
               </div>
-              <span class="door-hover-pill">Open the door →</span>
+              <span class="door-hover-pill">Open door →</span>
             </div>
 
             <!-- Door 3: Design & Video -->
@@ -168,7 +193,7 @@
                   <span class="brass-handle" aria-hidden="true"></span>
                 </button>
               </div>
-              <span class="door-hover-pill">Open the door →</span>
+              <span class="door-hover-pill">Open door →</span>
             </div>
 
             <!-- Door 4: Growth & Excel -->
@@ -187,7 +212,7 @@
                   <span class="brass-handle" aria-hidden="true"></span>
                 </button>
               </div>
-              <span class="door-hover-pill">Open the door →</span>
+              <span class="door-hover-pill">Open door →</span>
             </div>
           </div>
 
@@ -196,7 +221,7 @@
             <div class="door-detail-inner">
               <span class="detail-kicker" id="detail-kicker">01 / DISCIPLINE</span>
               <h3 id="detail-title">Web &amp; 3D Development</h3>
-              <p class="detail-desc" id="detail-desc">Interactive 3D animation websites, dynamic platforms, and high-converting web experiences.</p>
+              <p class="detail-desc" id="detail-desc">Interactive 3D websites, bilingual corporate platforms, and high-converting storefronts.</p>
               <ul class="detail-list" id="detail-list"></ul>
               <div class="detail-actions">
                 <button type="button" class="pill-btn pill-primary" id="enter-selected-door">
@@ -241,43 +266,43 @@
         <div class="story-rail">
           <article class="milestone-item active" data-year="2026" data-range="2025 – PRESENT" data-index="01 / 04" data-pct="25">
             <span class="rail-dot"></span>
-            <h3>3D Web, Dynamic Sites &amp; Full-Funnel Growth</h3>
-            <p class="milestone-sub">Independent Creator &amp; Digital Consultant · @Ymerkhan10</p>
+            <h3>Global Web, E-Commerce, AI Apps &amp; Growth Systems</h3>
+            <p class="milestone-sub">Independent Builder &amp; Digital Consultant · PK, UAE, UK, USA, Canada &amp; Australia</p>
             <ul>
-              <li>Designing and coding interactive 3D animation websites and dynamic web platforms.</li>
-              <li>Running SEO, Local SEO, Paid SEO, Lead Generation, and Meta Ads campaigns.</li>
-              <li>Managing social media marketing strategies built around high-retention video &amp; visuals.</li>
+              <li>Delivered production WordPress, Shopify, WooCommerce, and custom websites for clients including <strong>PayNest Technologies (UAE)</strong>, <strong>Rohians Cargo (Dubai)</strong>, <strong>The Other 23 Wellness (USA)</strong>, <strong>Handmade Studio &amp; Masjid-e-Bilaal (UK)</strong>, <strong>YNC Pipe Insulation (Canada)</strong>, and <strong>Wenderland Tattoo (Australia)</strong>.</li>
+              <li>Built AI software products including <strong>SparkMind</strong> (intelligent desktop assistant) and a 24/7 bilingual English/Arabic <strong>AI Call Center &amp; Booking Agent</strong>, alongside cross-platform Flutter &amp; Python solutions.</li>
+              <li>Combined dynamic/3D web engineering with Local SEO, Paid SEO, Google Ads, Meta Ads, and Amazon/E-commerce growth.</li>
             </ul>
           </article>
 
           <article class="milestone-item" data-year="2025" data-range="2024 – 2025" data-index="02 / 04" data-pct="50">
             <span class="rail-dot"></span>
-            <h3>App Development &amp; Microsoft 365 Systems</h3>
-            <p class="milestone-sub">Software &amp; Business Automation · Cross-Platform</p>
+            <h3>Founder &amp; Creative Director — Scents Enclave</h3>
+            <p class="milestone-sub">E-Commerce &amp; Fragrance House · scentsenclave.com</p>
             <ul>
-              <li>Coding functional web and mobile applications from UI prototype to working product.</li>
-              <li>Building advanced Excel dashboards, KPI trackers, and automated Microsoft 365 workflows.</li>
-              <li>Connecting campaign analytics directly into clean executive reporting sheets.</li>
+              <li>Launched <strong>Scents Enclave</strong>, a direct-to-consumer Pakistani fragrance house with 29 long-wear Signature (30%) and Royal (50%) concentration perfumes.</li>
+              <li>Built and managed the Shopify storefront, product creative direction, short-form reel edits, Meta Ads acquisition, and technical SEO end-to-end.</li>
+              <li>Engineered Excel &amp; Microsoft 365 inventory, unit-economics, and ROAS attribution workbooks to run operations by numbers.</li>
             </ul>
           </article>
 
           <article class="milestone-item" data-year="2024" data-range="2023 – 2024" data-index="03 / 04" data-pct="75">
             <span class="rail-dot"></span>
-            <h3>Video Editor &amp; Graphic Designer</h3>
-            <p class="milestone-sub">Creative Production · Brand &amp; Social Media</p>
+            <h3>Brand Identity, Video Editing &amp; Channel Management</h3>
+            <p class="milestone-sub">Dervaish ki Baithak (Brooklyn, NY) &amp; Clay Handi (Buffalo, NY)</p>
             <ul>
-              <li>Editing commercial reels, paced short-form videos, motion graphics, and color grades.</li>
-              <li>Crafting brand identities, social carousels, ad creatives, and high-CTR thumbnails.</li>
+              <li>Created a complete 6-part brand identity package for <strong>Dervaish ki Baithak</strong>—logo suite, Nastaliq Urdu &amp; English serif typography, YouTube/TikTok kits, video editing, thumbnails, and publishing.</li>
+              <li>Directed visual content, social media management, and brand storytelling for <strong>Clay Handi</strong> in Buffalo, New York.</li>
             </ul>
           </article>
 
           <article class="milestone-item" data-year="2023" data-range="2022 – 2023" data-index="04 / 04" data-pct="100">
             <span class="rail-dot"></span>
-            <h3>Web Design Foundations</h3>
-            <p class="milestone-sub">UI/UX &amp; Front-End Craft</p>
+            <h3>Web Design, Code &amp; Excel Foundations</h3>
+            <p class="milestone-sub">Multi-Disciplinary Craft · Design Meets Data</p>
             <ul>
-              <li>Started building responsive layouts, typography systems, and clean interactive websites.</li>
-              <li>Combined visual design instincts with practical front-end code.</li>
+              <li>Started blending visual design, video editing, and responsive web development with structured Microsoft Excel &amp; 365 reporting systems.</li>
+              <li>Focused on one goal: building work that looks unmistakable and produces real business outcomes.</li>
             </ul>
           </article>
         </div>
@@ -298,14 +323,14 @@
             <span>Let's build it together.</span>
           </h2>
           <p class="cta-sub">
-            From 3D dynamic websites and custom apps to video editing, graphic design, Excel/M365 systems, and SEO &amp; Meta Ads—let's turn your idea into measurable results.
+            Whether you need a 3D dynamic website, custom AI/mobile app, brand video &amp; design package, Excel &amp; Microsoft 365 system, or SEO &amp; Meta Ads growth—let's talk.
           </p>
           <div class="cta-actions">
             <button type="button" class="pill-btn pill-primary open-project-modal">
               <span>Start a project</span>
               <span class="btn-arrow-circle" aria-hidden="true">→</span>
             </button>
-            <a href="#doors" class="pill-btn pill-outline">See my work</a>
+            <a href="https://wa.me/923280954015?text=Hi%20Umer%2C%20I%27d%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer" class="pill-btn pill-whatsapp">WhatsApp · 0328-0954015</a>
             <a href="https://www.instagram.com/ymerkhan/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-outline">Instagram · @ymerkhan</a>
             <a href="https://github.com/Ymerkhan10" target="_blank" rel="noopener noreferrer" class="pill-btn pill-outline">GitHub · @Ymerkhan10</a>
           </div>
@@ -314,7 +339,7 @@
     </section>
   </main>
 
-  <!-- Dedicated Door Showcase Page View (revealed after 3D door-swing transition) -->
+  <!-- Dedicated Door Showcase Page View -->
   <section id="door-showcase-view" class="door-showcase-view" aria-hidden="true">
     <div class="ambient-glow showcase-glow" aria-hidden="true"></div>
     <div class="container">
@@ -345,18 +370,18 @@
           <input type="text" name="name" placeholder="Client or company name" required />
         </label>
         <label>
-          <span>Email or Instagram Handle</span>
-          <input type="text" name="contact" placeholder="you@example.com or @handle" required />
+          <span>Your Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required />
         </label>
         <label>
           <span>Discipline Needed</span>
           <select name="service">
             <option>3D Animation / Dynamic Website</option>
-            <option>Web Design / App Development</option>
+            <option>App / AI Product Development</option>
             <option>Video Editing &amp; Graphic Design</option>
             <option>SEO, Local/Paid SEO &amp; Lead Generation</option>
             <option>Meta Ads &amp; Social Media Marketing</option>
-            <option>Excel &amp; Microsoft 365 Automation</option>
+            <option>Excel &amp; Microsoft 365 Dashboards</option>
           </select>
         </label>
         <label>
@@ -364,11 +389,36 @@
           <textarea name="message" rows="3" placeholder="Goals, timeline, or reference links..." required></textarea>
         </label>
         <button type="submit" class="pill-btn pill-primary full-width">
-          <span>Send Project Brief</span>
+          <span>Send Project Brief via WhatsApp</span>
           <span class="btn-arrow-circle" aria-hidden="true">→</span>
         </button>
+        <a href="https://wa.me/923280954015?text=Hi%20Umer%2C%20I%27d%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer" class="pill-btn pill-whatsapp full-width">Chat Directly on WhatsApp (+92 328 0954015)</a>
         <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
       </form>
+    </div>
+  </div>
+
+  <!-- On-Site Case Study Modal (Zero External Redirects) -->
+  <div class="modal-backdrop" id="case-study-modal" aria-hidden="true">
+    <div class="modal-card case-study-card" role="dialog" aria-modal="true" aria-labelledby="cs-title">
+      <button type="button" class="modal-close" id="close-case-study" aria-label="Close case study">×</button>
+      <span class="detail-kicker" id="cs-eyebrow">CASE STUDY</span>
+      <h3 id="cs-title">Project Title</h3>
+      <p class="cs-sub" id="cs-sub"></p>
+      <div class="cs-img-wrap">
+        <img id="cs-img" src="" alt="" />
+      </div>
+      <p class="cs-desc" id="cs-desc"></p>
+      <div class="cs-section-label">Key Deliverables &amp; Contribution</div>
+      <ul class="cs-bullets" id="cs-bullets"></ul>
+      <div class="stack-tags cs-tags" id="cs-tags"></div>
+      <div class="cs-actions">
+        <button type="button" class="pill-btn pill-primary open-project-modal" id="cs-inquire-btn">
+          <span>Request similar project</span>
+          <span class="btn-arrow-circle" aria-hidden="true">→</span>
+        </button>
+        <a href="https://wa.me/923280954015?text=Hi%20Umer%2C%20I%20saw%20a%20case%20study%20on%20your%20portfolio%20and%20want%20to%20discuss%20a%20similar%20project!" target="_blank" rel="noopener noreferrer" class="pill-btn pill-whatsapp">WhatsApp · 0328-0954015</a>
+      </div>
     </div>
   </div>
 
@@ -381,7 +431,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>© 2026 Umer Khan (@Ymerkhan10)</span>
-      <span>3D Web · App Dev · Video &amp; Design · Excel &amp; M365 · SEO &amp; Meta Ads</span>
+      <span>Scents Enclave · 3D Web · Apps · Design · Excel &amp; M365 · SEO &amp; Meta Ads</span>
     </div>
   </footer>
 

@@ -51,7 +51,7 @@ if (mobileMenuBtn && mobileDrawer) {
 // 2. Hero 3D Spiral-Bound Flip-Card Notebook
 const roles = [
   "Web & 3D Developer",
-  "App & AI Builder",
+  "App & Software Builder",
   "Video Editor",
   "Graphic & Web Designer",
   "Excel & M365 Expert",
@@ -76,7 +76,7 @@ function flipRole() {
     roleCurrent.textContent = roles[roleIdx];
     notebook.classList.remove("is-flipping");
     flipping = false;
-  }, 660);
+  }, 760);
 }
 
 let flipTimer = setInterval(flipRole, 2600);
@@ -276,13 +276,13 @@ const doorCatalog = {
     ],
   },
   app: {
-    kicker: "02 / APP, SOFTWARE & AI DEVELOPMENT",
-    title: "App, Software & AI Development",
-    desc: "Cross-platform Flutter apps running on Android, iOS (iPhone), macOS, Windows PC & Web—alongside AI desktop assistants, 24/7 bilingual voice agents, and custom software.",
+    kicker: "02 / APP & SOFTWARE DEVELOPMENT",
+    title: "App & Software Development",
+    desc: "Cross-platform Flutter apps running on Android, iOS (iPhone), macOS, Windows PC & Web—alongside intelligent desktop assistants, 24/7 bilingual voice agents, and custom software.",
     bullets: [
       { icon: "✦", text: "PinPop (pinpop.lol) — Cross-platform Flutter app for Android, iOS, Mac, PC & Web" },
-      { icon: "◎", text: "SparkMind — Context-aware AI desktop assistant & multi-app automation" },
-      { icon: "☎", text: "24/7 Bilingual English/Arabic AI Call Center & Booking Agents with CRM" },
+      { icon: "◎", text: "SparkMind — Context-aware desktop assistant & multi-app automation" },
+      { icon: "☎", text: "24/7 Bilingual English/Arabic automated Call Center & Booking Agents with CRM" },
       { icon: "▣", text: "Unified Flutter codebase, native UI/UX, USB/Wi-Fi sync & device licensing" },
       { icon: "⚙", text: "Custom software, Python tools, API integrations & workflow automation" },
     ],
@@ -319,8 +319,8 @@ const doorCatalog = {
         url: "pinpop.lol · Flutter Desktop",
       },
       {
-        eyebrow: "AI DESKTOP APPLICATION",
-        name: "SparkMind — Intelligent AI Assistant",
+        eyebrow: "DESKTOP APPLICATION",
+        name: "SparkMind — Intelligent Desktop Assistant",
         sub: "Observe → Interpret → Delegate → Act",
         desc: "Context-aware desktop digital assistant combining natural language processing, real-time screen and system monitoring, multi-app automation, and role-scoped multi-agent orchestration.",
         deliverables: [
@@ -328,24 +328,24 @@ const doorCatalog = {
           "Role-scoped multi-agent task delegation across desktop apps",
           "Analytics dashboard tracking automation performance & quality scores",
         ],
-        tags: ["AI Desktop App", "Multi-Agent", "Python & NLP", "Automation"],
+        tags: ["Desktop App", "Multi-Agent", "Python & NLP", "Automation"],
         img: "assets/proj-sparkmind.jpg",
-        alt: "SparkMind intelligent AI assistant dashboard",
+        alt: "SparkMind intelligent desktop assistant dashboard",
         url: "sparkmind.app",
       },
       {
         eyebrow: "AGENTIC VOICE & CRM · ENGLISH & ARABIC",
-        name: "24/7 AI Call Center & Booking Agent",
+        name: "24/7 Automated Call Center & Booking Agent",
         sub: "Automated Phone Agents · Appointments · Built-In CRM",
-        desc: "Dual AI phone agents (Booking Agent & Call Center Agent) operating 24/7 in English and Arabic—answering calls, booking or rescheduling appointments, warm-transferring, and saving logs directly to CRM.",
+        desc: "Dual automated phone agents (Booking Agent & Call Center Agent) operating 24/7 in English and Arabic—answering calls, booking or rescheduling appointments, warm-transferring, and saving logs directly to CRM.",
         deliverables: [
-          "24/7 English & Arabic voice AI handling inbound calls and bookings",
+          "24/7 English & Arabic automated voice agent handling inbound calls and bookings",
           "Automated appointment rescheduling & warm transfer to human teams",
           "Built-in CRM saving call recordings, transcripts & booking history",
         ],
-        tags: ["AI Voice App", "EN / AR Bilingual", "Booking CRM", "24/7"],
+        tags: ["Automated Voice App", "EN / AR Bilingual", "Booking CRM", "24/7"],
         img: "assets/proj-callcenter.jpg",
-        alt: "AI Call Center and Booking Agent system",
+        alt: "Automated Call Center and Booking Agent system",
         url: "ai-callcenter.app",
       },
       {
@@ -438,7 +438,7 @@ const doorCatalog = {
         url: "@scentsenclavepk · Ads",
       },
       {
-        eyebrow: "MY FRAGRANCE HOUSE · SHOPIFY UI & BRAND",
+        eyebrow: "SCENTS ENCLAVE · SHOPIFY UI & BRAND",
         name: "Scents Enclave — Luxury Perfume Storefront",
         sub: "scentsenclave.com · 29 Long-Wear Perfumes · Signature 30% & Royal 50%",
         desc: "Direct-to-consumer Pakistani fragrance house selling 29 Men's, Women's, Unisex, Gift Bundle & Tester SKUs through a custom luxury Shopify storefront.",
@@ -573,6 +573,80 @@ const doorCatalog = {
       },
     ],
   },
+  flow: {
+    kicker: "05 / AUTOMATED WORKFLOWS",
+    title: "Automated Workflows",
+    desc: "End-to-end workflows that take repetitive data and ad operations off people's plates: Excel data pipelines, portal submissions, and ad-account automation.",
+    bullets: [
+      { icon: "⇄", text: "Excel data pipelines that auto-sort and route weekly files" },
+      { icon: "⇪", text: "Portal submission flow: RTO Abbottabad portal, then the FBR portal" },
+      { icon: "⌖", text: "Meta Ads autopilot: rule-based budget and creative decisions (in testing)" },
+      { icon: "▦", text: "Excel & Microsoft 365 automation: lookups, reorder alerts, ROAS ledgers" },
+      { icon: "✓", text: "Scheduled digests and notifications over WhatsApp or email" },
+    ],
+    projects: [
+      {
+        eyebrow: "FBR PROJECT · RTO ABBOTTABAD",
+        name: "FBR Weekly Excel Segregation Workflow",
+        sub: "fbr-invoice-pro.tech · Automated data routing to RTO Abbottabad and FBR portals",
+        desc: "Automated workflow for the RTO Abbottabad FBR project. Six Excel files arrive every week; the workflow segregates the incoming data automatically and submits it to the RTO Abbottabad portal first, then on to the original FBR portal.",
+        deliverables: [
+          "Automatic segregation of the six weekly Excel files, with no manual sorting",
+          "Two-stage submission: RTO Abbottabad portal first, then the FBR portal",
+          "Built to work alongside the FBR Invoice Pro invoicing platform",
+        ],
+        tags: ["Excel Automation", "FBR", "RTO Abbottabad", "Portal Workflow"],
+        img: "assets/fbr-hero.jpg",
+        alt: "FBR Invoice Pro platform homepage",
+        url: "fbr-invoice-pro.tech",
+      },
+      {
+        eyebrow: "FBR INVOICE PRO · PLATFORM",
+        name: "FBR Invoice Pro — Submission Flow",
+        sub: "Create account, set up invoices, send and track",
+        desc: "The platform this workflow connects to: an FBR-compliant invoicing service with Excel import and export, bulk send to FBR, purchase and sales invoices, supplier management, and reports.",
+        deliverables: [
+          "Three-step flow: create account, create invoices, send to FBR and track",
+          "Excel import and export plus bulk send to FBR on higher plans",
+          "Automated tax calculations and submission tracking",
+        ],
+        tags: ["FBR Compliance", "Excel Import", "Bulk Send", "Invoicing"],
+        img: "assets/fbr-process.jpg",
+        alt: "FBR Invoice Pro how it works: create account, set up, send and track",
+        url: "fbr-invoice-pro.tech",
+      },
+      {
+        eyebrow: "META ADS · WORKFLOW IN TESTING",
+        name: "Meta Ads Autopilot Workflow",
+        sub: "Graph API · Rule-based decisions · Excel ROAS ledger · Scheduled digest",
+        desc: "A five-step workflow that pulls ad-set performance from the Meta Graph API, applies budget and creative rules, logs results to an Excel ROAS ledger, and sends a scheduled summary. Currently in testing; the preview shows the architecture with sample data.",
+        deliverables: [
+          "Scheduled pull of ad-set metrics from the Meta Graph API",
+          "Rule-based pause, scale and creative-rotation decisions",
+          "Automatic Excel ROAS ledger updates and a summary digest",
+        ],
+        tags: ["Meta Ads", "Workflow Automation", "Excel Ledger", "In Testing"],
+        img: "assets/workflow-meta-autopilot.png",
+        alt: "Meta Ads autopilot workflow diagram with sample data",
+        url: "Meta Ads Autopilot · Preview",
+      },
+      {
+        eyebrow: "EXCEL & MICROSOFT 365 · SAMPLE DATA BLURRED",
+        name: "Excel Workflow Automation",
+        sub: "XLOOKUP · SUMIFS · Conditional reorder flags · M365 sync",
+        desc: "Excel workbooks that run on formulas instead of manual updates: lookups for unit cost, automatic reorder flags, and ROAS attribution that refreshes as new data is pasted in.",
+        deliverables: [
+          "XLOOKUP valuation and automatic low-stock reorder flags",
+          "SUMIFS and INDEX/MATCH reporting that refreshes with new data",
+          "Shared through Microsoft 365 for team access",
+        ],
+        tags: ["Excel", "Microsoft 365", "XLOOKUP", "Automation"],
+        img: "assets/excel-inventory-operations.png",
+        alt: "Excel inventory workflow workbook with sample data blurred",
+        url: "Operations_Inventory_M365.xlsx",
+      },
+    ],
+  },
 };
 
 const doorsStage = document.getElementById("doors-stage");
@@ -603,6 +677,13 @@ function selectDoor(key) {
     slot.classList.toggle("is-selected", slot.dataset.door === key);
   });
   doorsStage.setAttribute("data-mode", "expanded");
+
+  const panel = document.getElementById("door-detail-panel");
+  if (panel) {
+    panel.classList.remove("flip-in");
+    void panel.offsetWidth;
+    panel.classList.add("flip-in");
+  }
 
   if (detailKicker) detailKicker.textContent = data.kicker;
   if (detailTitle) detailTitle.textContent = data.title;
@@ -918,3 +999,28 @@ if (lightbox && lightboxClose) {
     if (e.target === lightbox) closeBox();
   });
 }
+
+// 7. Reel-style door hover: spotlight hovered door, dim the rest, blinking pill follows the pointer
+(function initDoorHover() {
+  const pill = document.getElementById("door-cursor-pill");
+  const row = document.getElementById("doors-row");
+  if (!pill || !row || !window.matchMedia("(hover: hover)").matches) return;
+
+  document.querySelectorAll(".door-slot").forEach((slot) => {
+    slot.addEventListener("mouseenter", () => {
+      row.classList.add("has-hover");
+      slot.classList.add("is-hovered");
+      pill.textContent = slot.classList.contains("is-selected") ? "Step inside" : "Open the door";
+      pill.classList.add("visible");
+    });
+    slot.addEventListener("mousemove", (e) => {
+      pill.style.left = `${e.clientX}px`;
+      pill.style.top = `${e.clientY}px`;
+    });
+    slot.addEventListener("mouseleave", () => {
+      row.classList.remove("has-hover");
+      slot.classList.remove("is-hovered");
+      pill.classList.remove("visible");
+    });
+  });
+})();

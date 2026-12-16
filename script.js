@@ -967,8 +967,8 @@ if (contactForm && formStatus) {
     const waText = encodeURIComponent(
       `Hi Umer! My name is ${name} (${email}).\nProject: ${service}\nBrief: ${message}`
     );
-    window.open(`https://wa.me/923280954015?text=${waText}`, "_blank", "noopener,noreferrer");
-    formStatus.textContent = `Opening WhatsApp (+92 328 0954015) with your "${service}" brief ready to send!`;
+    window.open(`https://wa.me/923429540015?text=${waText}`, "_blank", "noopener,noreferrer");
+    formStatus.textContent = `Opening WhatsApp with your "${service}" brief ready to send!`;
     contactForm.reset();
   });
 }
